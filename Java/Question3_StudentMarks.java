@@ -1,13 +1,6 @@
-/**
- * Question 3: Student Subject Marks 3x3 Group-Average Grid
- *
- * Computes and prints both per-student (row) averages and per-subject (column)
- * averages across a 3-by-3 marks table.
- */
 public class Question3_StudentMarks {
 
     public static void main(String[] args) {
-        // Rows represent students (S1, S2, S3); columns represent subjects (Math, Science, English)
         int[][] marks = {
             {80, 70, 90},
             {60, 80, 70},
@@ -17,7 +10,6 @@ public class Question3_StudentMarks {
         int numStudents = marks.length;
         int numSubjects = marks[0].length;
 
-        // Calculate and display row averages (per student)
         for (int student = 0; student < numStudents; student++) {
             int studentTotal = 0;
             for (int subject = 0; subject < numSubjects; subject++) {
@@ -32,7 +24,6 @@ public class Question3_StudentMarks {
         }
         System.out.println();
 
-        // Calculate and display column averages (per subject)
         for (int subject = 0; subject < numSubjects; subject++) {
             int subjectTotal = 0;
             for (int student = 0; student < numStudents; student++) {
