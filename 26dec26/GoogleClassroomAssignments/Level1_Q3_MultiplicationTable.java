@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Level1_Q3_MultiplicationTable {
+
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        int tableSize = 10;
+
+        System.out.print("Enter a number: ");
+        int number = input.nextInt();
+
+        int[] table = new int[tableSize];
+
+        for (int i = 0; i < table.length; i++) {
+            table[i] = number * (i + 1);
+        }
+
+        for (int i = 0; i < table.length; i++) {
+            System.out.println(number + " * " + (i + 1) + " = " + table[i]);
+        }
+
+        input.close();
+    }
+}
